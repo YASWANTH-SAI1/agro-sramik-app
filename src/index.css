@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Agricultural theme - Green and earthy tones */
+    --background: 35 20% 98%;
+    --foreground: 120 8% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 120 8% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 8% 15%;
+
+    --primary: 120 45% 25%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 80 30% 85%;
+    --secondary-foreground: 120 8% 15%;
+
+    --muted: 80 20% 92%;
+    --muted-foreground: 120 5% 45%;
+
+    --accent: 95 35% 70%;
+    --accent-foreground: 120 8% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 80 15% 88%;
+    --input: 80 15% 88%;
+    --ring: 120 45% 25%;
+
+    /* Agricultural specific colors */
+    --agricultural-green: 120 45% 25%;
+    --agricultural-light: 95 35% 70%;
+    --earth-brown: 25 35% 45%;
+    --harvest-gold: 45 85% 60%;
+    --field-green: 100 40% 35%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(120 45% 25%), hsl(100 40% 35%));
+    --gradient-earth: linear-gradient(180deg, hsl(80 30% 85%), hsl(35 20% 98%));
+
+    /* Shadows */
+    --shadow-soft: 0 2px 8px hsl(120 45% 25% / 0.1);
+    --shadow-card: 0 4px 12px hsl(120 45% 25% / 0.15);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 120 15% 8%;
+    --foreground: 80 20% 92%;
+
+    --card: 120 12% 12%;
+    --card-foreground: 80 20% 92%;
+
+    --popover: 120 12% 12%;
+    --popover-foreground: 80 20% 92%;
+
+    --primary: 95 35% 70%;
+    --primary-foreground: 120 15% 8%;
+
+    --secondary: 120 8% 20%;
+    --secondary-foreground: 80 20% 92%;
+
+    --muted: 120 8% 20%;
+    --muted-foreground: 80 15% 65%;
+
+    --accent: 120 8% 20%;
+    --accent-foreground: 80 20% 92%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 80 20% 92%;
+
+    --border: 120 8% 20%;
+    --input: 120 8% 20%;
+    --ring: 95 35% 70%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
